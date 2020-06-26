@@ -50,9 +50,9 @@ The event is called when the player receives a new statistic.
 
 **event#getNumber()** - returns current value of statistic
 
-**event.getPreviousState()** - returns arena state before change
+**event#getPreviousState()** - returns arena state before change
 
-**event.getState()** - returns current arena state
+**event#getState()** - returns current arena state
 
 **event#getArena()** - returns existing arena that is stopped
 
