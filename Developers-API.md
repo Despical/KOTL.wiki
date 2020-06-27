@@ -17,8 +17,8 @@ Maven repository usually contains latest releases, if not, please check in few d
 ```
 2. Add the dependency
 ```xml
- <dependencies>
-            <dependency>
+    <dependencies>
+        <dependency>
             <groupId>com.github.Despical</groupId>
             <artifactId>KOTL</artifactId>
             <version>1.0.0</version>
@@ -50,12 +50,6 @@ The event is called when the player receives a new statistic.
 
 **event#getNumber()** - returns current value of statistic
 
-**event#getPreviousState()** - returns arena state before change
-
-**event#getState()** - returns current arena state
-
-**event#getArena()** - returns existing arena that is stopped
-
 # Stats Storage
 
 ## Table of contents
@@ -75,7 +69,7 @@ You can easily get online players stats using KOTL API - Stats Storage class.
 Very easy, right?
 
 #### Requesting sorted statistics of all players
-To access sorted statistics hMap with players you must call it from StatsStorage<br> class.
+To access sorted statistics HashMap with players you must call it from StatsStorage<br> class.
 
 #### Example:
 ```java
