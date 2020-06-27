@@ -26,4 +26,5 @@ Sadly, we must shut off. Maybe you consider changing your server version?
 ```
 
 #### When will King of the Ladder support 1.16 and above
-We are waiting for HolographicDisplays plugin to update our plugin to 1.16 and above.
+We are waiting for HolographicDisplays plugin to update our plugin to 1.16 and above.<br>
+Also 1.8 support will come with the 1.16 support.
