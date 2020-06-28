@@ -13,7 +13,7 @@
 ![Imgur](https://i.imgur.com/SSv1gQG.png)
 
 #### Supported versions of King of the Ladder
-Supported versions are currently 1.9-1.15.2. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
+Supported versions are currently 1.8.3-1.16.1. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
 ```php
 _   _           _                                                    _                _
  | \ | |   ___   | |_     ___   _   _   _ __    _ __     ___    _ __  | |_    ___    __| |
@@ -26,5 +26,5 @@ Sadly, we must shut off. Maybe you consider changing your server version?
 ```
 
 #### When will King of the Ladder support 1.16 and above
-We are waiting for HolographicDisplays plugin to update our plugin to 1.16 and above.<br>
-Also 1.8 support will come with the 1.16 support.
+Now we are supporting wide range of Spigot versions from 1.8.3 to 1.16.1<br>
+Check out the new update [here](https://www.spigotmc.org/resources/king-of-the-ladder-1-8-3-1-16-2.80686/).
