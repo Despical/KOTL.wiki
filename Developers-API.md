@@ -21,7 +21,7 @@ Maven repository usually contains latest releases, if not, please check in few d
         <dependency>
             <groupId>com.github.Despical</groupId>
             <artifactId>KOTL</artifactId>
-            <version>1.0.2</version>
+            <version>1.0.6</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
