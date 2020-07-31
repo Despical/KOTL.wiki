@@ -1,6 +1,6 @@
 ## King of the Ladder official wiki
 
-| [Commands and <br> permission](https://github.com/Despical/KOTL/wiki/Commands-and-permissions)                   | Simple arena <br> setup                       | [FAQ](https://github.com/Despical/KOTL/wiki/Frequently-Asked-Questions)                                       | [Developers API](https://github.com/Despical/KOTL/wiki/Developers-API) | 
+| [Commands and <br> permission](https://github.com/Despical/KOTL/wiki/Commands-and-permissions)                   | [Simple arena <br> setup](https://www.youtube.com/watch?v=O_vkf_J4OgY)                       | [FAQ](https://github.com/Despical/KOTL/wiki/Frequently-Asked-Questions)                                       | [Developers API](https://github.com/Despical/KOTL/wiki/Developers-API) | 
 | :----------------------:                  | :--------------:                         | :--:                                      | :------------: |
 | ![image](https://i.imgur.com/8FJE8tg.png) | ![image](https://i.imgur.com/ekmDyHw.png)| ![image](https://i.imgur.com/4SndPkW.png) | ![image](https://i.imgur.com/RDZGbgs.png)
 | KOTL Commands and <br> permissions        | How to create <br> arena tutorial        | Frequently asked <br> questions           | Some stuff for <br> developers
