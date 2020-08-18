@@ -23,7 +23,7 @@ config.yml is very well commented. No need to explain more any part of it.
 
 ##### Part of config.yml
 
-![Imgur](https://i.imgur.com/ECFi3o8.png)
+![Imgur](https://i.imgur.com/IjhTfdE.png)
 
 #### mysql.yml
 Here you can set up MySQL plugin configuration. You need to enable MySQL<br> first in **config.yml**. Set **DatabaseActivated** option to **true**.
