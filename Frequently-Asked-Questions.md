@@ -1,6 +1,6 @@
 ## Table of contents
 - [Limitation of liability disclaimer](#limitation-of-liability-disclaimer)
-- [When King of the Ladder will support 1.16.2?](#when-will-king-of-the-ladder-support-1162)
+- [When King of the Ladder will support 1.16.3?](#when-will-king-of-the-ladder-support-1163)
 - [What versions do support King of the Ladder?](#supported-versions-of-king-of-the-ladder)
 - [What are scoreboard variables?](#scoreboard-variables)
 
@@ -14,7 +14,7 @@
 ![Imgur](https://i.imgur.com/SSv1gQG.png)
 
 #### Supported versions of King of the Ladder
-Supported versions are currently 1.8.3-1.16.2. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
+Supported versions are currently 1.8.3-1.16.3. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
 ```php
 _   _           _                                                    _                _
  | \ | |   ___   | |_     ___   _   _   _ __    _ __     ___    _ __  | |_    ___    __| |
@@ -26,9 +26,9 @@ Your server version is not supported by King of the Ladder!
 Sadly, we must shut off. Maybe you consider changing your server version?
 ```
 
-#### When will King of the Ladder support 1.16.2
+#### When will King of the Ladder support 1.16.3
 Now we are supporting wide range of Spigot versions from 1.8.3 to 1.16.2<br>
-Check out the new update [here](https://www.spigotmc.org/resources/king-of-the-ladder-1-8-3-1-16-2.80686/).
+Check out the new update [here](https://www.spigotmc.org/resources/king-of-the-ladder-1-8-3-1-16-3.80686/).
 
 #### Scoreboard variables
 | Variable | Description | Requirements |
