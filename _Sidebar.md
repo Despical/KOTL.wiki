@@ -7,4 +7,4 @@
   * [Plugin files explained](https://github.com/Despical/KOTL/wiki/Plugin-Files-Explanation)
 # Development space
   * [Developer API](https://github.com/Despical/KOTL/wiki/Developers-API)
-  * [Java Docs](https://javadoc.jitpack.io/com/github/Despical/KOTL/pre-1.1.1/javadoc/)
+  * [Java Docs](https://javadoc.jitpack.io/com/github/Despical/KOTL/latest/javadoc/)
