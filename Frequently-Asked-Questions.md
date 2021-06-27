@@ -1,34 +1,17 @@
 ## Table of contents
-- [Limitation of liability disclaimer](#limitation-of-liability-disclaimer)
-- [When King of the Ladder will support 1.16.5?](#when-will-king-of-the-ladder-support-1165)
-- [What versions do support King of the Ladder?](#supported-versions-of-king-of-the-ladder)
+- [What versions do we support?](#supported-minecraft-versions)
+- [Which Java versions do we support?](#supported-java-versions)
 - [What are scoreboard variables?](#scoreboard-variables)
 
-### Limitation of liability disclaimer
-
-**King of the Ladder** plugin **SHOULD BE RUN** on a separate world when using it on<br> multi-mode servers like Factions, Survival, SkyBlock etc.
-
-#### What King of the Ladder modifies in the world:
-- Might not be compatible with other minigames (game behavior may broke)
-
-![Imgur](https://i.imgur.com/SSv1gQG.png)
-
-#### Supported versions of King of the Ladder
-Supported versions are currently 1.8-1.16.5. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
-```php
-_   _           _                                                    _                _
- | \ | |   ___   | |_     ___   _   _   _ __    _ __     ___    _ __  | |_    ___    __| |
- |  \| |  / _ \  | __|   / __| | | | | | '_ \  | '_ \   / _ \  | '__| | __|  / _ \  / _` |
- | |\  | | (_) | | |_    \__ \ | |_| | | |_) | | |_) | | (_) | | |    | |_  |  __/ | (_| |
- |_| \_|  \___/   \__|   |___/  \__,_| | .__/  | .__/   \___/  |_|     \__|  \___|  \__,_|
-                                       |_|     |_|
+#### Supported Minecraft Versions
+Supported versions are currently 1.8 - 1.17.
+```
 Your server version is not supported by King of the Ladder!
 Sadly, we must shut off. Maybe you consider changing your server version?
 ```
 
-#### When will King of the Ladder support 1.16.5
-Now we are supporting wide range of Spigot versions from 1.8 to 1.16.5<br>
-Check out the new update [here](https://www.spigotmc.org/resources/king-of-the-ladder-1-8-1-16-5.80686/).
+#### Supported Java Versions
+This plugin is compiling with using JDK 8 but future updates won't support this version of Java. So, maybe consider to update your version to at least JDK 11 and later.
 
 #### Scoreboard variables
 | Variable | Description | Requirements |
