@@ -39,7 +39,7 @@ dependencies {
 ### Player Statistic Change Event
 This event calls when user's any statistic change.
 
-#### Example
+#### Example Usage
 ```java
 @EventHandler
 public void onStatChange(KOTLPlayerStatisticChangeEvent event){
