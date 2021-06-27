@@ -12,14 +12,14 @@
 
 #### Player Commands
 
-| Command                 | Permissions | Description |
+| Command                 | Permission | Description |
 | :------:                | :---------: | :--------:  |
 | /kotl stats | None      | Shows your stats |
 | /kotl top   | None      | Shows TOP 10 players of<br>specified statistic<br>Statistics: score and tours_played |
 
 #### Admin Commands
 
-| Command | Permissions | Description | Executors |
+| Command | Permission | Description | Executors |
 | :-----: | :---------: | :---------: | :----------------: |
 | /kotl create | kotl.admin.create | Creates new<br>arena with<br> specified name | Player |
 | /kotl edit | kotl.admin.edit | Opens setup<br>editor for the<br>existing arena | Player |
@@ -29,7 +29,7 @@
  
 #### Other Permissions
 
-| Command | Permissions | Description |
+| Command | Permission | Description |
 | :-----: | :---------: | :---------: |
 | None | kotl.updatenotify | Notifies about<br>plugin update<br>on the join |
 | General commands<br>(not only kotl commands) | kotl.command.override | Allows to use<br>every command<br>while being<br>in-game |
