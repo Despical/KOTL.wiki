@@ -1,7 +1,7 @@
 ## Table of contents
 - [Maven Dependency](#maven-dependency)
 - [Gradle Dependency](#gradle-dependency)
-- [KOTL Events](#king-of-the-ladder-events)
+- [Player Statistic Change Event](#player-statistic-change-event)
 
 ### Using King of the Ladder API
 The project isn't in the Central Repository yet, so specifying a repository is needed.<br>
@@ -36,10 +36,7 @@ dependencies {
 }
 ```
 
-### King of the Ladder Events
-- [KOTLPlayerStatisticChangeEvent](#kotlplayerstatisticchangeevent)
-
-#### KOTLPlayerStatisticChangeEvent
+#### Player Statistic Change Event
 This event calls when user's any statistic change.
 
 #### Example
