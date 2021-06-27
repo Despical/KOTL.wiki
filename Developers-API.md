@@ -1,7 +1,7 @@
 ## Table of contents
 - [Maven Dependency](#maven-dependency)
 - [Gradle Dependency](#gradle-dependency)
-- [KOTL Events](#events)
+- [KOTL Events](#king-of-the-ladder-events)
 
 ### Using King of the Ladder API
 The project isn't in the Central Repository yet, so specifying a repository is needed.<br>
@@ -24,7 +24,7 @@ To add this project as a dependency to your project, add the following to your p
 </dependency>
 ```
 
-### Gradle Dependency
+#### Gradle Dependency
 ```
 repositories {
     maven { url 'https://jitpack.io' }
