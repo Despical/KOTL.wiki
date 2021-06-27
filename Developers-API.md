@@ -42,7 +42,7 @@ This event calls when user's any statistic change.
 #### Example Usage
 ```java
 @EventHandler
-public void onStatChange(KOTLPlayerStatisticChangeEvent event){
+public void onStatChange(KOTLPlayerStatisticChangeEvent event) {
     StatsStorage.StatisticType stat = event.getStatisticType();
     int value = event.getNumber();
 
