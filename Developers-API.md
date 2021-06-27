@@ -2,29 +2,41 @@
 - [Maven Repository](#maven-repository)
 - [Stats Storage](#stats-storage)
 
-# Maven Repository
-Maven repository usually contains latest releases, if not, please check in few days if<br> release is there.
+## Documentation
+More information can be found on the [wiki page](https://github.com/Despical/KOTL/wiki). The [Javadoc](https://javadoc.jitpack.io/com/github/Despical/KOTL/latest/javadoc/index.html) can be browsed. Questions
+related to the usage of King of the Ladder should be posted on my [Discord server](https://discord.com/invite/Vhyy4HA).
 
-##### How to accsess repo:
-1. Add repository
+## Using King of the Ladder API
+The project isn't in the Central Repository yet, so specifying a repository is needed.<br>
+To add this project as a dependency to your project, add the following to your pom.xml:
+
+### Maven dependency
+
 ```xml
-    <repositories>
-        <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
-        </repository>
-    </repositories>
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
 ```
-2. Add the dependency
 ```xml
-    <dependencies>
-        <dependency>
-            <groupId>com.github.Despical</groupId>
-            <artifactId>KOTL</artifactId>
-            <version>1.2.0</version>
-            <scope>provided</scope>
-        </dependency>
-    </dependencies>
+<dependency>
+    <groupId>com.github.Despical</groupId>
+    <artifactId>KOTL</artifactId>
+    <version>1.2.1</version>
+    <scope>compile</scope>
+</dependency>
+```
+
+### Gradle dependency
+```
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+```
+```
+dependencies {
+    compileOnly group: "com.github.Despical", name: "KOTL", version: "1.2.1";
+}
 ```
 
 # Events 
