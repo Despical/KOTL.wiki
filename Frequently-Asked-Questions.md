@@ -21,4 +21,3 @@ This plugin is compiling with using JDK 8 but future updates won't support this 
 | %king% | King's name in arena | None |
 | %score% | Total score of player | None |
 | %tours_played% | Player's total played tours amount |None |
-| [All PlaceholderAPI<br>placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) | Every placeholder supported by PAPI | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) |
