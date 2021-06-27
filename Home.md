@@ -1,13 +1,3 @@
-## King of the Ladder official wiki
+Welcome to the King of the Ladder wiki!
 
-| [Commands and <br> permission](https://github.com/Despical/KOTL/wiki/Commands-and-permissions)                   | [Simple arena <br> setup](https://www.youtube.com/watch?v=O_vkf_J4OgY)                       | [FAQ](https://github.com/Despical/KOTL/wiki/Frequently-Asked-Questions)                                       | [Developers API](https://github.com/Despical/KOTL/wiki/Developers-API) | 
-| :----------------------:                  | :--------------:                         | :--:                                      | :------------: |
-| ![image](https://i.imgur.com/8FJE8tg.png) | ![image](https://i.imgur.com/ekmDyHw.png)| ![image](https://i.imgur.com/4SndPkW.png) | ![image](https://i.imgur.com/RDZGbgs.png)
-| KOTL Commands and <br> permissions        | How to create <br> arena tutorial        | Frequently asked <br> questions           | Some stuff for <br> developers
-
-### Basic alerts YOU NEED to know:
-   
-   ![Imgur](https://i.imgur.com/4V2SD1x.png) <br>
-   ![Imgur](https://i.imgur.com/PR3hFTw.png) <br>
-   ![Imgur](https://i.imgur.com/0daHrAM.png) <br>
-   ![Imgur](https://i.imgur.com/7dajabL.png) 
+King of the Ladder is an old Minecraft mini game. Each player have to kick other players out of the ladders to be the king. The king tries to stand on the top of the ladders while not letting others to climb and punching them out of the way! If you have any problem with commands or permissions take a look at [Commands and Permissions](https://github.com/Despical/KOTL/wiki/Commands-and-permissions) page. If you want to know what are the placeholders are available in this plugin, take a look at [PAPI Placeholders](https://github.com/Despical/KOTL/wiki/PAPI-Placeholders) page. If you want to have more detailed information for plugin files, check out the [Plugin Files](https://github.com/Despical/KOTL/wiki/Plugin-Files-Explanation) page. If you want to learn how to use KOTL API look at [this](https://github.com/Despical/KOTL/wiki/Developers-API) page. Java Documents of plugin can be browsed by clicking button at sidebar and still having problems? Join our [Discord Server](https://discord.com/invite/Vhyy4HA).
