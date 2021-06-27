@@ -4,7 +4,7 @@
 - [What are scoreboard variables?](#scoreboard-variables)
 
 #### Supported Minecraft Versions
-Supported versions are currently 1.8 - 1.17.
+Supported versions are currently 1.8 - 1.17. Also upcoming versions are supported when they are released.
 ```
 Your server version is not supported by King of the Ladder!
 Sadly, we must shut off. Maybe you consider changing your server version?
