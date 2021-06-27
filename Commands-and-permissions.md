@@ -13,7 +13,7 @@
 
 | Command                 | Permissions | Description |
 | :------:                | :---------: | :--------:  |
-| /kotl stats<br>(player) | None        | Shows your stats |
+| /kotl stats<br><player> | None        | Shows your stats |
 | /kotl top <statistic>   | None        | Shows TOP 10 players of<br>specified statistic<br>Statistics: score and tours_played |
 
 #### Admin Commands
