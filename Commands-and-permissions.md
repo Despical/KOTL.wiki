@@ -14,17 +14,17 @@
 | Command                 | Permissions | Description |
 | :------:                | :---------: | :--------:  |
 | /kotl stats<br>(player) | None        | Shows your stats |
-| /kotl top [statistic]   | None        | Shows TOP 10 players of<br>specified statistic<br>Statistics: score and tours_played |
+| /kotl top <statistic>   | None        | Shows TOP 10 players of<br>specified statistic<br>Statistics: score and tours_played |
 
 #### Admin Commands
 
 | Command | Permissions | Description | Executors |
 | :-----: | :---------: | :---------: | :----------------: |
-| /kotl create [ID] | kotl.admin.create | Creates new<br> arena with<br> specified name | Player |
-| /kotl edit [arena] | kotl.admin.edit | Opens setup<br>editor for the<br>existing arena | Player |
+| /kotl create <id> | kotl.admin.create | Creates new<br> arena with<br> specified name | Player |
+| /kotl edit <arena> | kotl.admin.edit | Opens setup<br>editor for the<br>existing arena | Player |
 | /kotl list | kotl.admin| Prints list of<br> available arenas | Player/Console |
 | /kotl reload | kotl.admin | Reloads all game<br> instances they<br> will be stopped.<br>Usage highly discouraged! | Player/Console |
-| /kotl delete [arena] | kotl.admin.delete | Deletes specified<br> arena | Player/Console |
+| /kotl delete <arena> | kotl.admin.delete | Deletes specified<br> arena | Player/Console |
  
 #### Other Permissions
 
