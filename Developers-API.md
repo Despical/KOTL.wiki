@@ -36,7 +36,7 @@ dependencies {
 }
 ```
 
-#### Player Statistic Change Event
+### Player Statistic Change Event
 This event calls when user's any statistic change.
 
 #### Example
