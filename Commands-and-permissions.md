@@ -1,8 +1,8 @@
 ## Table of contents
 
 - [Player Commands](#-player-commands)
-- [Admin Commands & Permissions](#-admin-commands)
-- [Admin Commands & Permissions](#-other-permissions)
+- [Admin Commands and Permissions](#-admin-commands)
+- [Other Permissions](#-other-permissions)
 
 #### Commands and Permissions
 
