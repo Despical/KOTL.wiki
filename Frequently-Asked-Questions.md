@@ -14,10 +14,10 @@ Sadly, we must shut off. Maybe you consider changing your server version?
 This plugin is compiling with using JDK 8 but future updates won't support this version of Java. So, maybe consider to update your version to at least JDK 11 and later.
 
 ### Scoreboard variables
-| Variable | Description | Requirements |
-| :------: | :---------: | :----------: |
-| %arena% | Name of the arena | None |
-| %players% | Size of players in arena | None |
-| %king% | King's name in arena | None |
-| %score% | Total score of player | None |
-| %tours_played% | Player's total played tours amount |None |
+| Variable | Description |
+| :------: | :---------: |
+| %arena% | Name of the arena |
+| %players% | Size of players in arena |
+| %king% | King's name in arena |
+| %score% | Total score of player |
+| %tours_played% | Player's total played tours amount |
