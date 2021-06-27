@@ -2,8 +2,9 @@
 
 - [Player Commands](#-player-commands)
 - [Admin Commands & Permissions](#-admin-commands)
+- [Admin Commands & Permissions](#-other-permissions)
 
-### Commands and permissions
+### Commands and Permissions
 
 ```c#
 [<optional argument>] <required argument>
@@ -28,7 +29,7 @@
  
 #### Other Permissions
 
-| Command | Permissions | Description | Valid<br>executors |
-| :-----: | :---------: | :---------: | :----------------: |
-| None | kotl.updatenotify | Notifies about<br> plugin update<br> on the join | Player |
-| General commands<br>(not only kotl commands) | kotl.command.override | Allows to use<br> every command <br>while being<br> in-game | Player |
+| Command | Permissions | Description |
+| :-----: | :---------: | :---------: |
+| None | kotl.updatenotify | Notifies about<br> plugin update<br> on the join |
+| General commands<br>(not only kotl commands) | kotl.command.override | Allows to use<br> every command <br>while being<br> in-game |
