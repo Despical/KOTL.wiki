@@ -55,7 +55,7 @@ public void onStatChange(KOTLPlayerStatisticChangeEvent event){
 
 ### Statistic Types
 
-| Statistic name (enum) | Statistic identifier<br>(string) (for<br>advanced things) | Persistent | Description |
+| Enum Name | Statistic ID | Persistent | Description |
 | :-------------------: | :-------------------------------------------------------: | :--------: | :---------: |
 | TOURS_PLAYED | toursplayed | true | Played tours<br>amounts |
 | SCORE | score | true | Total score<br>amount |
