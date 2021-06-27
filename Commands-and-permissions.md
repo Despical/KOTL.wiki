@@ -32,4 +32,4 @@
 | Command | Permission | Description |
 | :-----: | :---------: | :---------: |
 | None | kotl.updatenotify | Notifies about<br>plugin update<br>on the join |
-| General commands<br>(not only kotl commands) | kotl.command.override | Allows to use<br>every command<br>while being<br>in-game |
+| General commands<br>(not only KOTL commands) | kotl.command.override | Allows to use<br>every command<br>while being<br>in-game |
