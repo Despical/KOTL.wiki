@@ -21,15 +21,15 @@
 
 | Command | Permissions | Description | Executors |
 | :-----: | :---------: | :---------: | :----------------: |
-| /kotl create | kotl.admin.create | Creates new<br> arena with<br> specified name | Player |
+| /kotl create | kotl.admin.create | Creates new<br>arena with<br> specified name | Player |
 | /kotl edit | kotl.admin.edit | Opens setup<br>editor for the<br>existing arena | Player |
-| /kotl list | kotl.admin| Prints list of<br> available arenas | Both |
-| /kotl reload | kotl.admin | Reloads all game<br> instances they<br> will be stopped.<br>Usage highly discouraged! | Both |
+| /kotl list | kotl.admin| Prints list of<br>available arenas | Both |
+| /kotl reload | kotl.admin | Reloads all game<br>instances they<br>will be stopped.<br>Usage highly discouraged! | Both |
 | /kotl delete | kotl.admin.delete | Deletes specified<br> arena | Both |
  
 #### Other Permissions
 
 | Command | Permissions | Description |
 | :-----: | :---------: | :---------: |
-| None | kotl.updatenotify | Notifies about<br> plugin update<br> on the join |
-| General commands<br>(not only kotl commands) | kotl.command.override | Allows to use<br> every command <br>while being<br> in-game |
+| None | kotl.updatenotify | Notifies about<br>plugin update<br>on the join |
+| General commands<br>(not only kotl commands) | kotl.command.override | Allows to use<br>every command<br>while being<br>in-game |
