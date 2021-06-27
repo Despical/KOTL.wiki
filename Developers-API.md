@@ -1,10 +1,6 @@
 ## Table of contents
-- [Maven Repository](#maven-repository)
-- [Stats Storage](#stats-storage)
-
-### Documentation
-More information can be found on the [wiki page](https://github.com/Despical/KOTL/wiki). The [Javadoc](https://javadoc.jitpack.io/com/github/Despical/KOTL/latest/javadoc/index.html) can be browsed. Questions
-related to the usage of King of the Ladder should be posted on my [Discord server](https://discord.com/invite/Vhyy4HA).
+- [Maven Dependency](#maven-dependency)
+- [Gradle Dependency](#gradle-dependency)
 
 ### Using King of the Ladder API
 The project isn't in the Central Repository yet, so specifying a repository is needed.<br>
