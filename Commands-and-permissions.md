@@ -4,7 +4,7 @@
 - [Admin Commands & Permissions](#-admin-commands)
 - [Admin Commands & Permissions](#-other-permissions)
 
-### Commands and Permissions
+#### Commands and Permissions
 
 ```c#
 [<optional argument>] <required argument>
