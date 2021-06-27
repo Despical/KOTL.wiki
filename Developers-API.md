@@ -39,7 +39,7 @@ dependencies {
 ### King of the Ladder Events
 - [KOTLPlayerStatisticChangeEvent](#kotlplayerstatisticchangeevent)
 
-### KOTLPlayerStatisticChangeEvent
+#### KOTLPlayerStatisticChangeEvent
 This event calls when user's any statistic change.
 
 #### Example
@@ -50,7 +50,7 @@ public void onStatChange(KOTLPlayerStatisticChangeEvent event){
     int value = event.getNumber();
 
     event.getPlayer().sendMessage("Updated statistic name: " + stat.name() + " , Updated value: " + value);
-    }
+}
 ```
 
 ### Statistic Types
