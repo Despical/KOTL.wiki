@@ -24,7 +24,7 @@
 | /kotl create | kotl.admin.create | Creates new<br>arena with<br> specified name | Player |
 | /kotl edit | kotl.admin.edit | Opens setup<br>editor for the<br>existing arena | Player |
 | /kotl list | kotl.admin| Prints list of<br>available arenas | Both |
-| /kotl reload | kotl.admin | Reloads all game<br>instances they<br>will be stopped.<br>Usage highly discouraged! | Both |
+| /kotl reload | kotl.admin | Reloads all game<br>instances they<br>will be stopped. | Both |
 | /kotl delete | kotl.admin.delete | Deletes specified<br> arena | Both |
  
 #### Other Permissions
