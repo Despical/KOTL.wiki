@@ -9,9 +9,8 @@ To add this project as a dependency to your project, add the following to your p
 ```xml
 <dependency>
     <groupId>me.despical</groupId>
-    <artifactId>kotl-premium</artifactId>
+    <artifactId>kotl</artifactId>
     <version>${version-here}</version>
-    <scope>system</scope>
-    <systemPath>${project.basedir}/libs/king-of-the-ladder-premimu-1.0.0.jar</systemPath>
+    <scope>provided</scope>
 </dependency>
 ```
