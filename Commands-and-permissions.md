@@ -2,7 +2,7 @@
 
 - [Player Commands and Permissions](#-player-commands)
 - [Admin Commands and Permissions](#-admin-commands)
-- [Other Permissions](#-other-permissions)
+- [Other Permissions](#other-permissions)
 
 #### Commands and Permissions
 
