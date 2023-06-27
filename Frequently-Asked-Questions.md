@@ -4,14 +4,10 @@
 - [What are scoreboard variables?](#scoreboard-variables)
 
 ### Supported Minecraft Versions
-Supported versions are currently 1.8 - 1.19.3. Also upcoming versions are supported when they are released.
-```
-Your server version is not supported by King of the Ladder!
-Sadly, we must shut off. Maybe you consider changing your server version?
-```
+Supported versions are currently 1.8 - 1.20.1. Also upcoming versions are supported when they are released.
 
 ### Supported Java Versions
-This plugin is compiling with using JDK 8 but future updates won't support this version of Java. So, maybe consider to update your version to at least JDK 11 and later.
+This plugin is compiling with using JDK 8 but future updates won't support this version of Java. So, maybe consider to update your version to at least JDK 17 and later.
 
 ### Scoreboard variables
 | Variable | Description |
