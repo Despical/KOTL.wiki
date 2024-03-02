@@ -4,10 +4,10 @@
 - [What are scoreboard variables?](#scoreboard-variables)
 
 ### Supported Minecraft Versions
-Supported versions are currently 1.8 - 1.20.1. Also upcoming versions are supported when they are released.
+Supported versions are currently 1.8 - 1.20+. Also upcoming versions are supported when they are released.
 
 ### Supported Java Versions
-This plugin is compiling with using JDK 8 but future updates won't support this version of Java. So, maybe consider to update your version to at least JDK 17 and later.
+This plugin is compiling with using JDK 17, so JDK 17 and newer versions are supported.
 
 ### Scoreboard variables
 | Variable | Description |
