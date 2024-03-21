@@ -27,6 +27,7 @@
 | /kotl reload | kotl.admin | Reloads all game<br>instances they<br>will be stopped. | Both |
 | /kotl delete | kotl.admin.delete | Deletes specified<br> arena | Both |
 | /kotl kick | kotl.admin.kick | Kicks specified player<br>if they're playing | Both |
+| /kotl help | kotl.admin.help | Sends commands and descriptions | Both |
  
 #### Other Permissions
 
