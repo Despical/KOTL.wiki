@@ -20,7 +20,7 @@ To add this project as a dependency to your project, add the following to your p
 <dependency>
     <groupId>com.github.Despical</groupId>
     <artifactId>KOTL</artifactId>
-    <version>2.8.1</version>
+    <version>2.8.4</version>
     <scope>compile</scope>
 </dependency>
 ```
@@ -34,7 +34,7 @@ repositories {
 ```
 ```
 dependencies {
-    compileOnly group: "com.github.Despical", name: "KOTL", version: "2.8.1;
+    compileOnly 'com.github.Despical:KOTL:2.8.4';
 }
 ```
 
