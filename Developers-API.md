@@ -20,21 +20,21 @@ To add this project as a dependency to your project, add the following to your p
 <dependency>
     <groupId>com.github.Despical</groupId>
     <artifactId>KOTL</artifactId>
-    <version>2.8.4</version>
+    <version>2.8.5</version>
     <scope>compile</scope>
 </dependency>
 ```
 
 #### Gradle Dependency
 
-```
+```gradle
 repositories {
     maven { url 'https://jitpack.io' }
 }
 ```
-```
+```gradle
 dependencies {
-    compileOnly 'com.github.Despical:KOTL:2.8.4';
+    compileOnly 'com.github.Despical:KOTL:2.8.5';
 }
 ```
 
