@@ -7,6 +7,7 @@ To use these placeholders your server must have the PlaceholdersAPI plugin.
 
 | Placeholder | Description |
 | :---------: | :---------: |
+| %kotl_arena% | Shows player's current arena, if they are in-game<br>or a message from messages file |
 | %kotl_score% | Shows your total score in-game |
 | %kotl_tours_played% | Shows your total amount of played tours |
 | %kotl_{arena<br>id}:king% | Shows the current king's name |
